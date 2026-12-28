@@ -1,0 +1,4 @@
+interface:
+  display_name: "Subagent Models · Модели субагентов"
+  short_description: "Choose model and effort · Выбор модели и усилия"
+  default_prompt: "Use $change-models-subagents to recommend a model and reasoning effort for each task, without starting agents."
